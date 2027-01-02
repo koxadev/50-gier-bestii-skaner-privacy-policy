@@ -16,44 +16,60 @@ section + section { margin-top: 3rem; border-top: 1px solid #ccc; padding-top: 1
 
 <section id="pl" lang="pl">
 <h1>Polityka prywatności aplikacji 50 Gier Bestii Skaner</h1>
-<p>Ta polityka dotyczy aplikacji 50 Gier Bestii Skaner na Androida. Twórcą aplikacji jest KoxaDev. Obowiązuje od 31 grudnia 2026 r.</p>
+<p>Ta polityka dotyczy aplikacji 50 Gier Bestii Skaner na Androida. Twórcą aplikacji jest KoxaDev. Obowiązuje od 2 stycznia 2027 r.</p>
 <h2>Jakie dane zbiera aplikacja</h2>
-<p>Aplikacja nie zbiera danych osobowych i nie wysyła twórcy żadnych danych. Nie wymaga konta, nie zawiera reklam ani narzędzi analitycznych. Uprawnienia do sieci używa tylko do przekazywania zdjęć rysunków i zdjęć do postów w grze, razem z podpisami, w tej samej sieci Wi-Fi: z telefonu gracza na telefon prowadzącego i z niego na laptop z grą.</p>
+<p>Aplikacja nie wymaga konta i nie zawiera reklam ani narzędzi analitycznych. Sieci używa tylko do przekazywania zdjęć do gry na laptopie prowadzącego. Sposób zależy od wersji aplikacji, którą sprawdzisz w jej ustawieniach:</p>
+<p><strong>Wersja 1.16 i nowsze</strong> wysyłają tylko zdjęcia rysunków, zaszyfrowane, przez internet. Korzystają z bazy danych Firebase Realtime Database firmy Google, którą prowadzi twórca aplikacji.</p>
+<p><strong>Wersja 1.15 i starsze</strong> nie wysyłają zdjęć do internetu. Przekazują zdjęcia rysunków i zdjęcia do postów w grze, razem z podpisami, tylko w tej samej sieci Wi-Fi.</p>
 <h2>Aparat</h2>
-<p>Aplikacja używa aparatu do odczytywania kodów QR i do robienia zdjęć rysunków oraz zdjęć do postów w grze. Przy kodach QR obraz jest przetwarzany na bieżąco w pamięci telefonu. Zdjęcie powstaje tylko po naciśnięciu przycisku na ekranie „Rysunki”. Aplikacja nie nagrywa filmów.</p>
-<h2>Zdjęcia i podpisy</h2>
-<p>Po zeskanowaniu kodu wyzwania telefon gracza wysyła zdjęcie, podpis wpisany przez gracza (jeśli wyzwanie o niego prosi) i identyfikator gracza do telefonu prowadzącego, którego adres jest w tym kodzie. Telefon prowadzącego trzyma zdjęcia z podpisami, których laptop jeszcze nie pobrał, i ostatnie zdjęcie tylko w pamięci aplikacji. Znikają po jej zamknięciu. Od otwarcia ekranu „Rysunki” do zamknięcia aplikacji mogą je pobrać urządzenia w tej samej sieci Wi-Fi, w tym laptop z grą. Zdjęcia i podpisy są przesyłane bez szyfrowania i nie trafiają do twórcy ani do internetu.</p>
+<p>Aplikacja używa aparatu do odczytywania kodów QR i do robienia zdjęć rysunków, a w wersji 1.15 i starszych także zdjęć do postów w grze. Przy kodach QR obraz jest przetwarzany na bieżąco w pamięci telefonu. Zdjęcie powstaje tylko po naciśnięciu przycisku na ekranie „Rysunki”. Aplikacja nie nagrywa filmów i nie zapisuje zdjęć w telefonie.</p>
 <p>Zgodę na aparat możesz cofnąć w ustawieniach Androida, ale bez niej skanowanie nie działa.</p>
+<h2>Zdjęcia w wersji 1.16 i nowszych</h2>
+<p>Zdjęcie rysunku jest wysyłane dopiero po naciśnięciu „Wyślij”, razem z identyfikatorem gracza i oznaczeniem tego, co jest narysowane. Telefon szyfruje to wszystko przed wysłaniem kluczem z kodu QR gry. W bazie widać tylko zaszyfrowane dane, losowy numer gry i czas wysłania, więc Google nie może zobaczyć zdjęcia ani gracza.</p>
+<p>Telefon pobiera też z tej bazy zaszyfrowaną listę graczy i rzeczy do narysowania, którą umieszcza tam gra na laptopie.</p>
+<p>Gra na laptopie usuwa zdjęcie z bazy zaraz po jego odebraniu. Jeśli gra została wcześniej zamknięta, zaszyfrowane zdjęcie czeka w bazie, aż ta sama gra znów zacznie odbierać zdjęcia. Wtedy je usuwa, a jeśli ma ponad 10 minut, robi to bez pokazywania. Jeśli gra już nigdy nie zacznie odbierać zdjęć, zaszyfrowane zdjęcie zostaje w bazie, dopóki nie usunie go twórca.</p>
+<h2>Zdjęcia i podpisy w wersji 1.15 i starszych</h2>
+<p>Po zeskanowaniu kodu wyzwania telefon gracza wysyła zdjęcie, podpis wpisany przez gracza (jeśli wyzwanie o niego prosi) i identyfikator gracza do telefonu prowadzącego, którego adres jest w tym kodzie. Telefon prowadzącego trzyma zdjęcia z podpisami, których laptop jeszcze nie pobrał, i ostatnie zdjęcie tylko w pamięci aplikacji. Znikają po jej zamknięciu. Od otwarcia ekranu „Rysunki” do zamknięcia aplikacji mogą je pobrać urządzenia w tej samej sieci Wi-Fi, w tym laptop z grą. Zdjęcia i podpisy są przesyłane bez szyfrowania i nie trafiają do twórcy ani do internetu.</p>
 <h2>Co jest zapisywane na urządzeniu</h2>
-<p>Tekst z kodu QR jest odszyfrowywany w telefonie i wyświetlany na ekranie. Aplikacja nie prowadzi historii skanowania. Zapisuje na urządzeniu tylko to, czy jest to telefon prowadzącego, oraz imię i identyfikator gracza z zeskanowanego kodu gracza. Gracza możesz usunąć w ustawieniach aplikacji przyciskiem „Zmień gracza”. Android może na krótko przechować ostatnio wyświetlony tekst, aby przywrócić ekran po powrocie do aplikacji.</p>
+<p>Tekst z kodu QR jest odszyfrowywany w telefonie i wyświetlany na ekranie. Aplikacja nie prowadzi historii skanowania. Zapisuje na urządzeniu tylko to, czy jest to telefon prowadzącego, od wersji 1.16 także numer i klucz gry, do której prowadzący wysyła zdjęcia, oraz imię i identyfikator gracza z zeskanowanego kodu gracza. Gracza możesz usunąć w ustawieniach aplikacji przyciskiem „Zmień gracza”. Android może na krótko przechować ostatnio wyświetlony tekst, aby przywrócić ekran po powrocie do aplikacji.</p>
 <h2>Udostępnianie danych</h2>
-<p>Aplikacja nie udostępnia danych twórcy ani innym firmom.</p>
+<p>W wersji 1.16 i nowszych zaszyfrowane zdjęcia są przechowywane na serwerach Google w Belgii. Google przetwarza je w imieniu twórcy. Przy połączeniu widzi też adres IP telefonu oraz jego model i wersję Androida i przechowuje te informacje przez kilka dni. Zasady Google: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+<p>Zdjęcia trafiają do gry prowadzącego. Aplikacja nie przekazuje danych nikomu innemu.</p>
 <h2>Bezpieczeństwo</h2>
-<p>Zeskanowany tekst jest przetwarzany wyłącznie na urządzeniu. Zdjęcia i podpisy opuszczają je tylko w sposób opisany wyżej.</p>
+<p>Zeskanowany tekst jest przetwarzany wyłącznie na urządzeniu. Zdjęcia opuszczają je tylko w sposób opisany wyżej. Wersja 1.16 i nowsze szyfrują zdjęcia i wysyłają je przez szyfrowane połączenie. Wersja 1.15 i starsze przesyłają je w sieci Wi-Fi bez szyfrowania.</p>
 <h2>Przechowywanie i usuwanie danych</h2>
-<p>Twórca nie ma żadnych Twoich danych, więc nie ma czego przechowywać ani usuwać. Odinstalowanie aplikacji usuwa ją z telefonu razem z jej danymi.</p>
+<p>W bazie pozostają tylko zaszyfrowane zdjęcia, których gra jeszcze nie odebrała. Aby poprosić o ich usunięcie, napisz na adres <a href="mailto:koxadev@gmail.com">koxadev@gmail.com</a> i podaj datę i godzinę wysłania, bo twórca nie widzi w bazie, czyje jest zdjęcie. Zdjęcia odebrane przez grę są na laptopie prowadzącego.</p>
+<p>Odinstalowanie aplikacji usuwa ją z telefonu razem z jej danymi.</p>
 <h2>Kontakt</h2>
 <p>Pytania dotyczące prywatności: <a href="mailto:koxadev@gmail.com">koxadev@gmail.com</a></p>
 </section>
 
 <section id="en" lang="en">
 <h1>50 Gier Bestii Skaner Privacy Policy</h1>
-<p>This policy covers the Android app 50 Gier Bestii Skaner. The app is made by KoxaDev. Effective 31 December 2026.</p>
+<p>This policy covers the Android app 50 Gier Bestii Skaner. The app is made by KoxaDev. Effective 2 January 2027.</p>
 <h2>What data the app collects</h2>
-<p>The app collects no personal data and sends no data to the developer. It needs no account, and contains no ads or analytics tools. It uses its network permission only to pass photos of drawings and photos for posts in the game, with their captions, within the same Wi-Fi network: from a player's phone to the host's phone, and from there to the laptop with the game.</p>
+<p>The app needs no account, and contains no ads or analytics tools. It uses the network only to pass photos to the game on the host's laptop. How it does so depends on the app version, which you can check in the app's settings:</p>
+<p><strong>Version 1.16 and newer</strong> send only photos of drawings, encrypted, over the internet. They use Google's Firebase Realtime Database, run by the app's developer.</p>
+<p><strong>Version 1.15 and older</strong> send no photos to the internet. They pass photos of drawings and photos for posts in the game, with their captions, only within the same Wi-Fi network.</p>
 <h2>Camera</h2>
-<p>The app uses the camera to read QR codes and to take photos of drawings and photos for posts in the game. For QR codes, the image is processed live in the phone's memory. A photo is taken only when you press the button on the "Rysunki" screen. The app records no video.</p>
-<h2>Photos and captions</h2>
-<p>After scanning a challenge code, a player's phone sends the photo, the caption the player typed (if the challenge asks for one) and the player's identifier to the host's phone, whose address is in that code. The host's phone keeps photos with their captions the laptop has not fetched yet, and the latest photo, only in the app's memory. They are gone once the app is closed. From opening the "Rysunki" screen until the app is closed, devices on the same Wi-Fi network, including the laptop with the game, can fetch them. Photos and captions are sent without encryption and do not go to the developer or the internet.</p>
+<p>The app uses the camera to read QR codes and to take photos of drawings and, in version 1.15 and older, photos for posts in the game. For QR codes, the image is processed live in the phone's memory. A photo is taken only when you press the button on the "Rysunki" screen. The app records no video and does not save photos on the phone.</p>
 <p>You can withdraw camera permission in Android settings, but scanning does not work without it.</p>
+<h2>Photos in version 1.16 and newer</h2>
+<p>A photo of a drawing is sent only after you press "Wyślij", together with the player's identifier and a label for what was drawn. The phone encrypts all of this before sending, with a key from the game's QR code. The database shows only encrypted data, a random game number and the time it was sent, so Google cannot see the photo or the player.</p>
+<p>The phone also downloads from this database an encrypted list of players and things to draw, which the game on the laptop puts there.</p>
+<p>The game on the laptop deletes a photo from the database as soon as it has received it. If the game was closed before that, the encrypted photo waits in the database until the same game starts receiving photos again. The game then deletes it, without showing it if it is more than 10 minutes old. If the game never receives photos again, the encrypted photo stays in the database until the developer deletes it.</p>
+<h2>Photos and captions in version 1.15 and older</h2>
+<p>After scanning a challenge code, a player's phone sends the photo, the caption the player typed (if the challenge asks for one) and the player's identifier to the host's phone, whose address is in that code. The host's phone keeps photos with their captions the laptop has not fetched yet, and the latest photo, only in the app's memory. They are gone once the app is closed. From opening the "Rysunki" screen until the app is closed, devices on the same Wi-Fi network, including the laptop with the game, can fetch them. Photos and captions are sent without encryption and do not go to the developer or the internet.</p>
 <h2>What is stored on your device</h2>
-<p>The text in a QR code is decrypted on the phone and shown on the screen. The app keeps no scan history. It stores on the device only whether this is the host's phone, and the player's name and identifier from a scanned player code. You can remove the player in the app's settings with the "Zmień gracza" button. Android may briefly hold the last text shown so that it can restore the screen when you return to the app.</p>
+<p>The text in a QR code is decrypted on the phone and shown on the screen. The app keeps no scan history. It stores on the device only whether this is the host's phone, from version 1.16 also the number and key of the game the host sends photos to, and the player's name and identifier from a scanned player code. You can remove the player in the app's settings with the "Zmień gracza" button. Android may briefly hold the last text shown so that it can restore the screen when you return to the app.</p>
 <h2>Data sharing</h2>
-<p>The app shares no data with the developer or other companies.</p>
+<p>In version 1.16 and newer, encrypted photos are stored on Google's servers in Belgium. Google processes them on the developer's behalf. When the phone connects, Google also sees its IP address, model and Android version, and keeps this information for a few days. Google's terms: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a>.</p>
+<p>Photos go to the host's game. The app passes no data to anyone else.</p>
 <h2>Security</h2>
-<p>The scanned text is processed only on the device. Photos and captions leave it only as described above.</p>
+<p>The scanned text is processed only on the device. Photos leave it only as described above. Version 1.16 and newer encrypt photos and send them over an encrypted connection. Version 1.15 and older send them over Wi-Fi without encryption.</p>
 <h2>Keeping and deleting data</h2>
-<p>The developer holds none of your data, so there is nothing to keep or delete. Uninstalling the app removes it from the phone along with its data.</p>
+<p>The database keeps only encrypted photos the game has not received yet. To ask for them to be deleted, write to <a href="mailto:koxadev@gmail.com">koxadev@gmail.com</a> with the date and time of sending, because the developer cannot see in the database whose photo it is. Photos the game has received are on the host's laptop.</p>
+<p>Uninstalling the app removes it from the phone along with its data.</p>
 <h2>Contact</h2>
 <p>Privacy questions: <a href="mailto:koxadev@gmail.com">koxadev@gmail.com</a></p>
 </section>
